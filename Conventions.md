@@ -48,26 +48,26 @@ feat(#22): 로그인 API 구현
 
 ---
 ### PR Template
-## 🎯 What is this PR
+### 🎯 What is this PR
 - 코드 변경 사유 및 목적 설명 (개요)
-## 📄 Changes Made
+### 📄 Changes Made
 - 구현 내용 설명
-## 🙋🏻‍ Review Point
+### 🙋🏻‍ Review Point
 - 리뷰어가 확인해야 할 사항 코멘트
-## ✅ Test
+### ✅ Test
 - [ ] 완료한 테스트 항목 
 > 스크린 샷 첨부
-## 🔗 Reference
+### 🔗 Reference
 
 Issue #{이슈번호}
 
 ---
 ### Issue Template
-## 어떤 기능인가요?
+### 어떤 기능인가요?
 
 > 추가하려는 기능에 대해 간결하게 설명해주세요
 
-## 작업 상세 내용
+### 작업 상세 내용
 
 - [ ] TODO
 - [ ] TODO
