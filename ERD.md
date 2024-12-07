@@ -21,7 +21,7 @@ erDiagram
         DATETIME updated_at "Last update timestamp"
     }
 
-    IssuedCoupon {
+    ISSUED_COUPON{
         BIGINT user_coupon_id PK "Primary Key"
         BIGINT member_id FK "Foreign Key referencing MEMBER"
         BIGINT coupon_id FK "Foreign Key referencing COUPON"
@@ -31,6 +31,6 @@ erDiagram
         DATETIME updated_at "Last update timestamp"
     }
 
-    MEMBER ||--o{ IssuedCoupon : ""
-    COUPON ||--o{ IssuedCoupon : ""
+    MEMBER ||--o{ ISSUED_COUPON: ""
+    COUPON ||--o{ ISSUED_COUPON: ""
 ```
