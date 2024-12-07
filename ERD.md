@@ -31,6 +31,6 @@ erDiagram
         DATETIME updated_at "Last update timestamp"
     }
 
-    MEMBER ||--o{ USER_COUPON : ""
-    COUPON ||--o{ USER_COUPON : ""
+    MEMBER ||--o{ IssuedCoupon : ""
+    COUPON ||--o{ IssuedCoupon : ""
 ```
